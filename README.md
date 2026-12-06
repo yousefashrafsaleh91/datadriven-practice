@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-27 |
 | [7-Day Token Retention](./practice/sql/7-day-token-retention) | SQL | Medium | 2026-10-27 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-10-26 |
-| [Above Average](./practice/sql/above-average) | SQL | Easy | 2026-10-26 |
+| [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-10-26 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-10-25 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-10-25 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-10-25 |
