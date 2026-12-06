@@ -2,7 +2,7 @@
 
 *Some switches never got flipped back.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/left_on)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/left_on)
 
 ## How it went
 
