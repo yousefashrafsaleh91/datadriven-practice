@@ -2,7 +2,7 @@
 
 *One small step at a time can cover a great distance.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_chain_transform)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_chain_transform)
 
 ## How it went
 
