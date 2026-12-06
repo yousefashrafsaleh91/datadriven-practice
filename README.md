@@ -64,7 +64,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-17 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-10-17 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
-| [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Easy | 2026-10-16 |
+| [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-10-16 |
 | [The Date Sorter](./practice/python/the-date-sorter) | Python | Medium | 2026-10-16 |
 | [Top of the Line](./practice/sql/top-of-the-line) | SQL | Medium | 2026-10-16 |
 | [The Missing Number](./practice/python/the-missing-number) | Python | Hard | 2026-10-16 |
