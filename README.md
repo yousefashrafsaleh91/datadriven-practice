@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-10-23 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Medium | 2026-10-23 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Easy | 2026-10-23 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Easy | 2026-10-23 |
+| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-10-23 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-22 |
 | [Minimum Parallel Workers](./practice/sql/minimum-parallel-workers) | SQL | Hard | 2026-10-22 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-10-21 |
