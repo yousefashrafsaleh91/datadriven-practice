@@ -84,7 +84,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-12 |
 | [Where They Used to Live](./practice/data_modeling/where-they-used-to-live) | Data Modeling | Medium | 2026-10-12 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
-| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-09-27 |
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-09-27 |
 | [Buried Digits](./practice/sql/buried-digits) | SQL | Medium | 2026-09-27 |
 
 <!-- datadriven:index:end -->
