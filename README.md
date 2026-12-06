@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [The Long Run](./practice/python/the-long-run) | Python | Easy | 2026-10-22 |
 | [Minimum Parallel Workers](./practice/sql/minimum-parallel-workers) | SQL | Hard | 2026-10-22 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-10-21 |
-| [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Medium | 2026-10-20 |
+| [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-20 |
 | [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Medium | 2026-10-20 |
 | [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Hard | 2026-10-20 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-20 |
