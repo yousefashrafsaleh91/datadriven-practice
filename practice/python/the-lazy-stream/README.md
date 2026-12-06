@@ -2,7 +2,7 @@
 
 *Some slots hold one value, some hold a batch. Level them out.*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_lazy_stream)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_lazy_stream)
 
 ## How it went
 
