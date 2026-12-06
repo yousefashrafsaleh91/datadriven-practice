@@ -2,7 +2,7 @@
 
 *Premium tokens, day by day.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/7_day_token_retention)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/7_day_token_retention)
 
 ## How it went
 
