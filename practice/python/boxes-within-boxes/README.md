@@ -1,8 +1,8 @@
-# The Lazy Stream
+# Boxes Within Boxes
 
-*Some slots hold one value, some hold a batch. Level them out.*
+*The box inside stays shut*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_lazy_stream)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/boxes_within_boxes)
 
 ## How it went
 
