@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Hard | 2026-10-20 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-20 |
 | [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-20 |
-| [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-10-20 |
+| [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-10-20 |
 | [Boxes Within Boxes](./practice/python/boxes-within-boxes) | Python | Easy | 2026-10-19 |
 | [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-10-19 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-10-19 |
