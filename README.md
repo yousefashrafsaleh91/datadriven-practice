@@ -76,7 +76,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [The Op Dispatcher](./practice/python/the-op-dispatcher) | Python | Easy | 2026-10-15 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-10-14 |
-| [The Quarter Turn](./practice/python/the-quarter-turn) | Python | Easy | 2026-10-14 |
+| [No Empty Seats](./practice/python/no-empty-seats) | Python | Easy | 2026-10-14 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-12 |
