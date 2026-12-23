@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-20 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-10-20 |
 | [Boxes Within Boxes](./practice/python/boxes-within-boxes) | Python | Easy | 2026-10-19 |
-| [The Field Counter](./practice/python/the-field-counter) | Python | Easy | 2026-10-19 |
+| [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-10-19 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-10-19 |
 | [The Last Mile](./practice/data_modeling/the-last-mile) | Data Modeling | Easy | 2026-10-19 |
 | [The Chain Transform](./practice/python/the-chain-transform) | Python | Hard | 2026-10-19 |
