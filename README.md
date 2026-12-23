@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-10-25 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-24 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-10-24 |
-| [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-10-23 |
+| [Talking Back](./practice/sql/talking-back) | SQL | Medium | 2026-10-23 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-23 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-23 |
