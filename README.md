@@ -56,7 +56,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-10-18 |
 | [The Tail Trimmer](./practice/python/the-tail-trimmer) | Python | Easy | 2026-10-17 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-17 |
-| [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Hard | 2026-10-17 |
+| [Versions of the Truth](./practice/sql/versions-of-the-truth) | SQL | Hard | 2026-10-17 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-10-17 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-17 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-17 |
