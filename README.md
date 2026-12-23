@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-23 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-22 |
-| [Minimum Parallel Workers](./practice/sql/minimum-parallel-workers) | SQL | Hard | 2026-10-22 |
+| [Skeleton Crew](./practice/sql/skeleton-crew) | SQL | Hard | 2026-10-22 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-20 |
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-10-20 |
