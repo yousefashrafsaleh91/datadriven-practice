@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-10-25 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-10-25 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-24 |
-| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-10-24 |
+| [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-10-24 |
 | [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-10-23 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-23 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
