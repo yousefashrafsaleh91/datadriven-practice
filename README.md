@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-10-24 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-10-24 |
 | [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-10-23 |
-| [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-10-23 |
+| [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-23 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-23 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-22 |
