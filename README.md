@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Bottom 2% Services by Spend](./practice/sql/bottom-2-services-by-spend) | SQL | Hard | 2026-10-27 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-27 |
 | [7-Day Token Retention](./practice/sql/7-day-token-retention) | SQL | Hard | 2026-10-27 |
-| [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-10-26 |
+| [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-10-26 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-10-26 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-10-25 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-10-25 |
