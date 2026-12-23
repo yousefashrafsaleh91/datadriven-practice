@@ -60,7 +60,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-10-17 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-17 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-17 |
-| [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-10-17 |
+| [Some Came Alone](./practice/python/some-came-alone) | Python | Easy | 2026-10-17 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-17 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-10-17 |
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-17 |
