@@ -73,7 +73,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-10-16 |
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-10-15 |
 | [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-10-15 |
-| [The Op Dispatcher](./practice/python/the-op-dispatcher) | Python | Easy | 2026-10-15 |
+| [Say the Word](./practice/python/say-the-word) | Python | Easy | 2026-10-15 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-10-14 |
 | [No Empty Seats](./practice/python/no-empty-seats) | Python | Easy | 2026-10-14 |

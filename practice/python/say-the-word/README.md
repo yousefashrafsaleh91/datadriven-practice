@@ -1,8 +1,8 @@
-# The Op Dispatcher
+# Say the Word
 
-*Name the operation, apply it everywhere.*
+*Five words can change everyone here*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_op_dispatcher)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/say_the_word)
 
 ## How it went
 
