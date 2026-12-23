@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [The Chain Transform](./practice/python/the-chain-transform) | Python | Hard | 2026-10-19 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-10-18 |
-| [The Tail Trimmer](./practice/python/the-tail-trimmer) | Python | Easy | 2026-10-17 |
+| [Your Number's Up](./practice/python/your-number-s-up) | Python | Easy | 2026-10-17 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-17 |
 | [Versions of the Truth](./practice/sql/versions-of-the-truth) | SQL | Hard | 2026-10-17 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-10-17 |
