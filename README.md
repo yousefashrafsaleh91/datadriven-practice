@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-10-30 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-10-29 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-10-29 |
-| [Mentorship User Pairs](./practice/sql/mentorship-user-pairs) | SQL | Medium | 2026-10-27 |
+| [Unlikely Mentors](./practice/sql/unlikely-mentors) | SQL | Medium | 2026-10-27 |
 | [Bottom 2% Services by Spend](./practice/sql/bottom-2-services-by-spend) | SQL | Hard | 2026-10-27 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-27 |
 | [Still Holding the Keys](./practice/sql/still-holding-the-keys) | SQL | Hard | 2026-10-27 |
