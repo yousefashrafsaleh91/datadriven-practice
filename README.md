@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-10-26 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-10-25 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-10-25 |
-| [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-10-25 |
+| [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-10-25 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-24 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-10-24 |
 | [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-10-23 |
