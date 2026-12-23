@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-20 |
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-10-20 |
-| [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Hard | 2026-10-20 |
+| [Stretched Thin](./practice/sql/stretched-thin) | SQL | Hard | 2026-10-20 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-20 |
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-20 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-10-20 |
