@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Still Holding the Keys](./practice/sql/still-holding-the-keys) | SQL | Hard | 2026-10-27 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-10-26 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-10-26 |
-| [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-10-25 |
+| [Failure to Appear](./practice/sql/failure-to-appear) | SQL | Medium | 2026-10-25 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-10-25 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-10-25 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-24 |
