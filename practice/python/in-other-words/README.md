@@ -1,8 +1,8 @@
-# The Chain Transform
+# In Other Words
 
-*One small step at a time can cover a great distance.*
+*Love is 3 letters from hate*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_chain_transform)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/in_other_words)
 
 ## How it went
 

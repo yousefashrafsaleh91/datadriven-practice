@@ -51,7 +51,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-10-19 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-10-19 |
 | [The Last Mile](./practice/data_modeling/the-last-mile) | Data Modeling | Easy | 2026-10-19 |
-| [The Chain Transform](./practice/python/the-chain-transform) | Python | Hard | 2026-10-19 |
+| [In Other Words](./practice/python/in-other-words) | Python | Hard | 2026-10-19 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-10-18 |
 | [Your Number's Up](./practice/python/your-number-s-up) | Python | Easy | 2026-10-17 |
