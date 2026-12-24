@@ -67,7 +67,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-10-16 |
 | [Days Out of Place](./practice/python/days-out-of-place) | Python | Medium | 2026-10-16 |
 | [Top of the Line](./practice/sql/top-of-the-line) | SQL | Medium | 2026-10-16 |
-| [The Missing Number](./practice/python/the-missing-number) | Python | Hard | 2026-10-16 |
+| [Notably Absent](./practice/python/notably-absent) | Python | Hard | 2026-10-16 |
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-10-16 |
 | [The Coin Vault](./practice/python/the-coin-vault) | Python | Medium | 2026-10-16 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-10-16 |
