@@ -71,7 +71,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-10-16 |
 | [The Coin Vault](./practice/python/the-coin-vault) | Python | Medium | 2026-10-16 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-10-16 |
-| [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-10-15 |
+| [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-10-15 |
 | [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-10-15 |
 | [Say the Word](./practice/python/say-the-word) | Python | Easy | 2026-10-15 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
