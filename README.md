@@ -72,7 +72,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yousef_ashraf91), committe
 | [The Coin Vault](./practice/python/the-coin-vault) | Python | Medium | 2026-10-16 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-10-16 |
 | [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-10-15 |
-| [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-10-15 |
+| [The Price of Good Taste](./practice/sql/the-price-of-good-taste) | SQL | Medium | 2026-10-15 |
 | [Say the Word](./practice/python/say-the-word) | Python | Easy | 2026-10-15 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-10-14 |
