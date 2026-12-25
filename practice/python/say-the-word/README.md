@@ -1,6 +1,6 @@
 # Say the Word
 
-*Five words can change everyone here*
+*5 words can change everyone here*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/say_the_word)
 
